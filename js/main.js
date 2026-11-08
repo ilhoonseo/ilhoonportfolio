@@ -560,6 +560,12 @@ document.addEventListener('DOMContentLoaded', () => {
     // 12. 수상 실적(Awards) 상세 정보 모달
     // ---------------------------------------------
     const awardDetails = {
+        awards4: {
+            title: "2006 제9회 울산 학생 정보올림피아드",
+            subtitle: "장려상 (경시 부문)",
+            image: "images/Awards4.jpg",
+            description: "울산광역시교육청이 주최하고 울산광역시교육과학연구원이 주관한 제9회 울산 학생 정보올림피아드 경시 부문에 대송중학교 3학년으로 참가하여 장려상을 수상하였습니다. 중학생 시절부터 이어 온 정보·프로그래밍 분야에 대한 관심을 보여 주는 기록입니다."
+        },
         awards1: {
             title: "2016 전남 모바일 앱 공모전",
             subtitle: "우수상 (전라남도지사상)",
