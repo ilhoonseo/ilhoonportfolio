@@ -562,27 +562,23 @@ document.addEventListener('DOMContentLoaded', () => {
     const awardDetails = {
         awards4: {
             title: "2006 제9회 울산 학생 정보올림피아드",
-            subtitle: "장려상 (경시 부문)",
-            image: "images/Awards4.jpg",
-            description: "울산광역시교육청이 주최하고 울산광역시교육과학연구원이 주관한 제9회 울산 학생 정보올림피아드 경시 부문에 대송중학교 3학년으로 참가하여 장려상을 수상하였습니다. 중학생 시절부터 이어 온 정보·프로그래밍 분야에 대한 관심을 보여 주는 기록입니다."
+            subtitle: "장려상",
+            image: "images/Awards4.jpg"
         },
         awards1: {
             title: "2016 전남 모바일 앱 공모전",
-            subtitle: "우수상 (전라남도지사상)",
-            image: "images/Awards1.jpg",
-            description: "전라남도에서 주최한 전국 단위 모바일 앱 개발 공모전에서 고등학생 신분으로 대학생 및 일반 개발자 팀들과 치열하게 경합하였습니다. 실생활과 밀접하게 연동되는 참신한 교육·생활 융합 모바일 솔루션을 자체 설계 및 코딩하여 독창성과 뛰어난 기술력을 입증하였고, 최종 본선에서 우수상을 당당히 수상하는 쾌거를 이루었습니다."
+            subtitle: "우수상",
+            image: "images/Awards1.jpg"
         },
         awards2: {
             title: "2016 소프트웨어 교육 에듀톤",
-            subtitle: "동상 (한국과학창의재단 이사장상)",
-            image: "images/Awards2.jpg",
-            description: "교육부가 주최하고 한국과학창의재단이 주관하는 소프트웨어 교육 전문 해커톤 대회 '에듀톤(EduThon)'에 예비 교사로서 출전하였습니다. 학생들이 능동적으로 컴퓨팅 사고력(Computational Thinking)을 기를 수 있는 놀이 기반 SW 교육 콘텐츠 및 피드백 중심의 알고리즘 교육 과정 모델을 제시하여 컴퓨터교육 분야에서 우수한 성적으로 동상을 수상하였습니다."
+            subtitle: "동상",
+            image: "images/Awards2.jpg"
         },
         awards3: {
             title: "멘사코리아 (Mensa Korea)",
-            subtitle: "정회원 (IQ 156 이상, 상위 2% 클럽)",
-            image: "images/Awards3.jpg",
-            description: "세계에서 가장 크고 오래된 고지능자 모임인 멘사(Mensa)의 한국 지부 정식 테스트에 응시하여 지능지수 상위 2% 기준을 탁월한 성적으로 통과하였습니다. 높은 논리력과 고차원적 인지 능력, 복합 문제 해결 기술을 바탕으로 초등교육 및 대학원 AI융합교육 분야에서 융합 인재 양성과 창의적 문제해결 프로세스 설계의 교육적 적용을 위해 적극적으로 힘쓰고 있습니다."
+            subtitle: "정회원",
+            image: "images/Awards3.jpg"
         }
     };
 
@@ -590,7 +586,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const modalImg = document.getElementById('modalImg');
     const modalTitle = document.getElementById('modalTitle');
     const modalSubtitle = document.getElementById('modalSubtitle');
-    const modalDescription = document.getElementById('modalDescription');
     const modalClose = document.getElementById('modalClose');
     let lastTrigger = null;
     let modalTimer;
@@ -603,7 +598,6 @@ document.addEventListener('DOMContentLoaded', () => {
             modalImg.alt = detail.title;
             modalTitle.textContent = detail.title;
             modalSubtitle.textContent = detail.subtitle;
-            modalDescription.textContent = detail.description;
             lastTrigger = trigger;
 
             clearTimeout(modalTimer);
